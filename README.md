@@ -1,5 +1,8 @@
 # SyntheticCortex
 
+<img width="2560" height="1440" alt="aas" src="https://github.com/user-attachments/assets/a57fd1aa-6bdf-4a5a-811d-d4536f2211d8" />
+
+
 Synthetic Cortex: Emotional and Instinctive Layer in LLMs Using Hormone and Neurotransmitter Models
   
 We modeled hormone and neurotransmitter loads to give LLMs artificial emotions and instinctive behavior tendencies, integrating them into the LLM's decision layers. The beta test of our first version has been released:
@@ -17,3 +20,6 @@ The first version, L1, performed far better than expected. We then moved to Phas
 By observing these variations, we can trigger instinctive behavior patterns. Emotions manipulate and reconstruct the output. For example, when hormones linked to motivation increase, the output layer dynamically reweights itself. However, when the rate of change crosses a certain threshold, emotion-driven outputs are redefined by instinctive protocols, which can dominate up to around 30 percent.
 
 Technical Details: https://www.scortexlabs.com/next1.html
+
+<img width="1920" height="1080" alt="Technology Pitch Deck Futuristic Talking Presentation (1)" src="https://github.com/user-attachments/assets/99388bf7-6f93-4044-a367-b3d2b97a91ce" />
+
