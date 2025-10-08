@@ -23,3 +23,5 @@ Technical Details: https://www.scortexlabs.com/next1.html
 
 <img width="1920" height="1080" alt="Technology Pitch Deck Futuristic Talking Presentation (1)" src="https://github.com/user-attachments/assets/99388bf7-6f93-4044-a367-b3d2b97a91ce" />
 
+
+STATEMENT ON OPEN SOURCE FREE SOFTWARE : https://www.scortexlabs.com/os.html 
