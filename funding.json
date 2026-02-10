@@ -1,0 +1,75 @@
+{
+    "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+    "version": "v1.1.0",
+    "entity": {
+        "type": "individual",
+        "role": "owner",
+        "name": "Baran Akyol",
+        "email": "scortexlabs@gmail.com",
+        "phone": "",
+        "description": "Researcher and developer focused on artificial intelligence architecture inspired by biological and neurochemical principles. Over a decade of software development experience combined with neuroanthropology-based expertise in modeling hormonal and neurotransmitter mechanisms. Building Synthetic Cortex as an open-source alternative to centralized AI systems, making advanced AI accessible to smaller institutions and independent developers through efficient, biologically-inspired architectures.",
+        "webpageUrl": {
+            "url": "https://scortexlabs.com",
+            "wellKnown": ""
+        }
+    },
+    "projects": [{
+        "guid": "synthetic-cortex",
+        "name": "Synthetic Cortex",
+        "description": "Synthetic Cortex is an AI architecture that models human brain cortical functions as modular layers, integrating neurochemical processes (hormones and neurotransmitters) into reasoning mechanisms of open-source LLMs. Rather than scaling through massive data volumes, the project demonstrates how human brain principles—emotional decision-making, parallel processing, episodic memory, and context-sensitive reasoning—can be mathematically modeled to create more efficient, interpretable, and capable AI systems. The architecture operates through seven reasoning phases, currently completing phases 1-4, with hallucination rates significantly reduced, energy efficiency substantially improved, and higher performance achieved with lower-parameter models. The project addresses critical issues in current LLMs: the black-box problem, hallucination, centralization barriers, computational costs, and static knowledge limitations. By making advanced AI accessible to smaller institutions without massive GPU requirements, Synthetic Cortex provides efficient, interpretable alternatives to centralized AI systems.",
+        "webpageUrl": {
+            "url": "https://scortexlabs.com/dalfa.html",
+            "wellKnown": ""
+        },
+        "repositoryUrl": {
+            "url": "https://scortexlabs.com/dalfa.html",
+            "wellKnown": ""
+        },
+        "licenses": ["spdx:Apache-2.0"],
+        "tags": ["artificial-intelligence", "llm", "neuroscience", "open-source", "reasoning-architecture", "efficiency", "interpretability"]
+    }],
+    "funding": {
+        "channels": [
+            {
+                "guid": "bank-transfer",
+                "type": "bank",
+                "address": "scortexlabs@gmail.com",
+                "description": "Bank transfer via IBAN. For direct bank transfer details, please contact scortexlabs@gmail.com"
+            },
+            {
+                "guid": "crypto",
+                "type": "payment-provider",
+                "address": "scortexlabs@gmail.com",
+                "description": "Cryptocurrency payments accepted. For wallet addresses and details, please contact scortexlabs@gmail.com"
+            },
+            {
+                "guid": "wise-transfer",
+                "type": "payment-provider",
+                "address": "scortexlabs@gmail.com",
+                "description": "International transfers via Wise. Please contact scortexlabs@gmail.com for Wise transfer details."
+            }
+        ],
+        "plans": [
+            {
+                "guid": "annual-fellowship-support",
+                "status": "active",
+                "name": "Annual Fellowship Support",
+                "description": "Support for the Fellowship program spanning Q1-Q4 2025. Funds cover development of remaining project phases (5-7), completion of benchmarking, user testing and community feedback integration, academic publication preparation, and final open-source release. This enables the project to advance from prototype to production-ready status with comprehensive documentation and community engagement.",
+                "amount": 128750,
+                "currency": "USD",
+                "frequency": "yearly",
+                "channels": ["bank-transfer", "crypto", "wise-transfer"]
+            },
+            {
+                "guid": "flexible-support",
+                "status": "active",
+                "name": "Flexible Support",
+                "description": "Support the Synthetic Cortex project with any amount to help advance research and development. Your contribution directly supports making advanced AI accessible to the broader community.",
+                "amount": 0,
+                "currency": "USD",
+                "frequency": "one-time",
+                "channels": ["bank-transfer", "crypto", "wise-transfer"]
+            }
+        ]
+    }
+}
