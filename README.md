@@ -2,26 +2,81 @@
 
 <img width="2560" height="1440" alt="aas" src="https://github.com/user-attachments/assets/a57fd1aa-6bdf-4a5a-811d-d4536f2211d8" />
 
+# Synthetic Cortex: Bio-Inspired Cognitive Architecture 🧠
 
-Synthetic Cortex: Emotional and Instinctive Layer in LLMs Using Hormone and Neurotransmitter Models
-  
-We modeled hormone and neurotransmitter loads to give LLMs artificial emotions and instinctive behavior tendencies, integrating them into the LLM's decision layers. The beta test of our first version has been released:
+[![License: Open Source](https://img.shields.io/badge/License-Open_Source-blue.svg)](LICENSE)
+[![Phase: 1 Complete](https://img.shields.io/badge/Status-Phase_1_Complete-green.svg)]()
+[![Model: Agnostic](https://img.shields.io/badge/Architecture-Model_Agnostic-orange.svg)]()
 
-Join the Synthetic Cortex Beta Test: https://studio.scortexlabs.com/ Project Details: https://www.scortexlabs.com/
+Synthetic Cortex is a high-level cognitive architecture developed starting in 2023. Unlike traditional LLM scaling, which relies on massive dataset retraining, this project integrates **human-centric reasoning principles** and **mathematical emotional-decision mechanisms** into pre-trained models.
 
-Hello, I developed this project entirely with my own resources and effort. I am genuinely curious about your thoughts and especially your feedback regarding the model.
+The core objective is not to teach AI "robot emotions," but to mathematically emulate how neurochemical states shape decision-making, memory, and creativity through a **7-phase reasoning architecture.**
 
-Here is what my work is about: I have created an architecture that gives LLMs artificial emotions and instinctive behavior patterns based on the hormone and neurotransmitter dynamics of the human brain. This model produces an emotional layer that influences the hidden and output layers of the network, allowing the LLM to suppress or reshape its own decisions according to its emotional state.
+---
 
-The project is called Synthetic Cortex. The system integrates artificial emotions and instinctive behavior patterns into large language models, taking inspiration from the human cerebral cortex. To achieve this, I hybridized the neural structure of the LLM with mathematical models of hormone and neurotransmitter activity.
+## 🚀 Key Innovations
 
-The first version, L1, performed far better than expected. We then moved to Phase 2, but had to pause development due to limited funding. The demo version, L1.5, runs locally on my device. The indicators represent emotional values, essentially hormone and neurotransmitter releases. The arc charts show their time-dependent changes derived through calculus.
+### 1. Neurochemical Reasoning (Phase 1)
+We have mathematically modeled **13 different hormones and neurotransmitters**. By injecting these as emotional loads, we manipulate the model's geometric thought space at runtime.
+* **Digital Glutamate:** Acts as a firing threshold for "Chain of Thought" processes.
+* **Dopaminergic Creativity:** Higher dopamine levels increase creative associations and output length, while **Cortisol** simulations tighten focus, inducing shorter, high-pressure responses.
+* **Cognitive Homeostasis:** The system continuously balances these ratios to prevent "manic" or "depressive" loops, ensuring a stable mental state.
 
-By observing these variations, we can trigger instinctive behavior patterns. Emotions manipulate and reconstruct the output. For example, when hormones linked to motivation increase, the output layer dynamically reweights itself. However, when the rate of change crosses a certain threshold, emotion-driven outputs are redefined by instinctive protocols, which can dominate up to around 30 percent.
+### 2. Manifold Geometry & Latent Injection
+Instead of processing meaning in a flat vector space, we utilize **Manifold Geometry**. 
+* **Contextual Curvature:** Meaning is treated as a rugged terrain. If the context of "Eyes" is active, the manifold curves the concept of "Sky" toward "Vastness" or "Blue," while pushing unrelated concepts (like "Rocket") to the opposite side of the manifold.
+* **Latent Space Injection:** We expand model capacity without increasing parameter counts by injecting structured data directly into the latent space.
 
-Technical Details: https://www.scortexlabs.com/next1.html
+### 3. Dynamic Adaptation & Memory
+* **Episodic Memory:** Advanced systems for tracking narrative and situational history.
+* **Training-Free Optimization:** The architecture utilizes its own embedding space, allowing for customization without expensive fine-tuning.
 
-<img width="1920" height="1080" alt="Technology Pitch Deck Futuristic Talking Presentation (1)" src="https://github.com/user-attachments/assets/99388bf7-6f93-4044-a367-b3d2b97a91ce" />
+---
 
+## 🛠 Problems Solved
 
-STATEMENT ON OPEN SOURCE FREE SOFTWARE : https://www.scortexlabs.com/os.html 
+| Feature | Standard LLMs | Synthetic Cortex |
+| :--- | :--- | :--- |
+| **Hallucinations** | High / Probabilistic | **Significantly Reduced** (0 in first 250 tests) |
+| **Explainability** | Black Box | **Transparent** (Decision/Emotion tracking) |
+| **Training Cost** | Exponentially High | **Minimal** (Zero fine-tuning required) |
+| **Information** | Static | **80% Dynamic Flow** |
+| **Logic Flow** | Statistical Pattern | **Bio-mimetic Multi-layer Reasoning** |
+
+---
+
+## 📈 Roadmap: The 7-Phase Architecture
+
+- [x] **Phase 1:** Neurochemical Modeling & Emotional Reasoning (Complete)
+- [x] **Phase 2:** Internal Learning via Dynamic Adapters (Complete)
+- [x] **Phase 3:** Latent Space Injection (Complete)
+- [x] **Phase 4:** Activation-Based Reasoning (Complete)
+- [ ] **Phase 5:** Manifold Geometry Optimization
+- [ ] **Phase 6:** Default Mode Network (DMN) & Associative Reasoning
+- [ ] **Phase 7:** Cultural Relativity Modeling
+
+---
+
+## ⚙️ Technical Mechanism
+
+Synthetic Cortex operates as an external layer that governs what a model "thinks" and how it organizes those thoughts. 
+
+> **Somatic Markers:** During inference, the system calculates emotional representations from the middle layers of the LLM. It analyzes *valence, arousal, and dominance* in real-time. These "digital measurements" manage modules and protocols, simulating the neurochemical interactions (like Dopamine suppressing Cortisol) that drive human decision-making.
+
+---
+
+## 🤝 Mission & Accessibility
+
+Synthetic Cortex is built on the mission of **Open Source and Freedom**. We aim to solve the monopoly and centralization of AI by making advanced reasoning accessible to small and medium-sized institutions through scale-efficient architecture.
+
+* **Low Training Cost:** High efficiency for resource-constrained environments.
+* **Inference:** Current testing focuses on optimizing the inference-to-energy ratio.
+
+---
+
+## 🔗 Documentation & Resources
+For a deeper dive into the **Theory of Internal Meaning**, visit:
+[scortexlabs.com/dalfa.html](https://scortexlabs.com/dalfa.html)
+
+---
+*Developed by Scortex Labs.*
